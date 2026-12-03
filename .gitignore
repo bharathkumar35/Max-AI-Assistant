@@ -1,0 +1,76 @@
+# ==========================================
+# MAX AI ASSISTANT - Git Ignore Configuration
+# ==========================================
+
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+credentials.json
+
+# Maven build artifacts
+target/
+*.class
+*.jar
+
+# Eclipse IDE configuration
+.settings/
+.classpath
+.project
+.metadata/
+.factorypath
+
+# IntelliJ and VS Code configuration
+.idea/
+*.iml
+.vscode/
+
+# Personal memory and private data
+jarvis_memory.json
+jarvis_personal_memory.txt
+.max/
+
+# Generated audio files
+MaxAudio/
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# Speech recognition models
+vosk-model*/
+models/
+
+# Python virtual environments and cache
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+logs/
+
+# Machine-specific configuration
+config.local.properties
+config.local.json
+
+# Windows and operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+# Development backups and local testing utilities
+*_Backup.java
+SarvamTtsTest.java
+
